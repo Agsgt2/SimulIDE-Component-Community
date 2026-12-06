@@ -1,0 +1,14 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#top {
+    background-color: blue;
+    width: max-content;
+    font-family: comic-sans;
+}
+
+#bottom:nth-child {
+    border-color: gray;
+    border-width: 10px;
+}
